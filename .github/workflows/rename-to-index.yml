@@ -14,5 +14,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -f index.html ]; then git rm -f index.html; fi
           git mv ce-ce-ni-de-kao-yan-neng-liang.html index.html
+          git rm -f .github/workflows/rename-to-index.yml
           git commit -m "Rename HTML to index.html"
           git push
